@@ -32,13 +32,13 @@
       "gender-marker"
     ],
     "topic": "Kansas law defining sex for state records",
-    "statement": "Kansas Statutes Annotated 77-207 defines an individual's 'sex' for purposes of Kansas law as the person's biological sex, either male or female, at birth, and states this applies notwithstanding any other provision of state law.",
-    "detail": "The statute defines a 'female' as a person whose biological reproductive system is developed to produce ova, and a 'male' as a person whose biological reproductive system is developed to fertilize the ova of a female. It states that laws distinguishing between the sexes are subject to intermediate constitutional scrutiny, and that a person with a medically verifiable diagnosis of a difference in sex development is entitled to protections under the Americans with Disabilities Act and applicable Kansas statutes. It was enacted in L. 2023, ch. 84, effective July 1.",
+    "statement": "Kansas Statutes Annotated 77-207 defines an individual's 'sex' or 'gender' for purposes of Kansas law as the person's biological sex, either male or female, at birth, and states this applies notwithstanding any other provision of state law.",
+    "detail": "The statute defines a 'female' as a person whose biological reproductive system is developed to produce ova, and a 'male' as a person whose biological reproductive system is developed to fertilize the ova of a female. It states that laws distinguishing between the sexes are subject to intermediate constitutional scrutiny, and that a person with a medically verifiable diagnosis of a difference in sex development is entitled to protections under the Americans with Disabilities Act and applicable Kansas statutes. It was enacted in 2023. A 2026 law (L. 2026, ch. 3) added the word 'gender' to the definition, effective February 26, 2026.",
     "prerequisites": [],
     "source": {
       "url": "https://ksrevisor.gov/statutes/chapters/ch77/077_002_0007.html",
-      "title": "Kansas Office of Revisor of Statutes — K.S.A. 77-207, Biological Sex; Application Thereof to Any State Law",
-      "last_verified": "2026-07-13",
+      "title": "Kansas Office of Revisor of Statutes — K.S.A. 77-207, Biological Sex or Gender; Application Thereof to Any State Law",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
     "verification_status": "needs_reverification",

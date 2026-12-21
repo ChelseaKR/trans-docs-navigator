@@ -105,11 +105,11 @@
       "name"
     ],
     "topic": "South Carolina birth certificate name change",
-    "statement": "South Carolina can only change the name on your birth certificate with a certified court order — the Department of Public Health says name changes and adoptions can only be applied to the record that way.",
-    "detail": "A certified court order carries a raised or inky seal; a photocopy isn't accepted, and the department keeps one certified copy permanently, so get more than one certified copy from the court. Most in-person amendment requests are completed within 1-2 business days, but court-ordered amendments may take up to 2 weeks. There's an additional $15 amendment fee, and a copy issued within the past year can be replaced for $3.",
+    "statement": "South Carolina changes the name on a birth certificate when you send the Department of Public Health a certified court order for the name change and a completed birth certificate application.",
+    "detail": "If you applied for your certificate within the past year, return all the old certificates with the court order. You can go to a vital records office in person or send everything by mail. The page says most in-person amendment requests are completed within 1–2 business days, but court-ordered amendments may take up to 2 weeks.",
     "cost": {
       "amount_usd": 15,
-      "note": "This is the additional amendment fee once the court order is processed. A record issued within the past year can be replaced for $3."
+      "note": "This is the amendment fee. There is also a $12 search fee, which includes one certified copy. Each additional copy costs $3."
     },
     "timeline": {
       "typical": "1 to 2 business days, or up to 2 weeks for court-ordered amendments"
@@ -120,11 +120,11 @@
     "source": {
       "url": "https://dph.sc.gov/public/vital-records/birth-certificates",
       "title": "South Carolina Department of Public Health — Birth Certificates",
-      "last_verified": "2026-07-13",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
-    "verification_status": "verified",
-    "recheck_sla_days": 90,
+    "verification_status": "needs_reverification",
+    "recheck_sla_days": 30,
     "language": "en"
   },
   {
@@ -135,17 +135,21 @@
       "gender-marker"
     ],
     "topic": "South Carolina birth certificate sex designation",
-    "statement": "South Carolina's Department of Public Health describes how to correct errors and process court-ordered name changes on a birth certificate, but its public guidance does not describe any process for changing the sex marker based on gender identity.",
-    "detail": "The page lists what can be fixed with a notarized affidavit (like a misspelled name or wrong date of birth) and what needs a certified court order (name changes and adoptions). Changing the recorded sex isn't mentioned in either category. Confirm current requirements directly with Vital Records before assuming a route exists.",
+    "statement": "South Carolina's Department of Public Health says the sex listed on a birth certificate can only be changed by an order from a court of competent jurisdiction (a court with the legal power to decide the case).",
+    "detail": "The department asks for a certified copy of the court order and a completed birth certificate application. Mark the reason as “Amend a certificate by court order.” You can go to a vital records office in person or send everything by mail. The page does not say which court to ask, or when a court will grant the order. It says court-ordered amendments may take up to 2 weeks. Call Vital Records or a local legal aid group before you file.",
     "prerequisites": [],
     "source": {
       "url": "https://dph.sc.gov/public/vital-records/birth-certificates",
       "title": "South Carolina Department of Public Health — Birth Certificates",
-      "last_verified": "2026-09-05",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
     "verification_status": "needs_reverification",
     "recheck_sla_days": 30,
-    "language": "en"
+    "language": "en",
+    "cost": {
+      "amount_usd": 15,
+      "note": "This is the amendment fee. There is also a $12 search fee, which includes one certified copy. Each additional copy costs $3."
+    }
   }
 ]

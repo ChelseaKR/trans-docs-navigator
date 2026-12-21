@@ -13,22 +13,22 @@
 | | Count |
 |---|---|
 | Records audited | 688 |
-| Load-bearing assertions found | 1571 |
-| — checked and **supported** by the cited source | 1039 |
+| Load-bearing assertions found | 1577 |
+| — checked and **supported** by the cited source | 1045 |
 | — checked and **UNSUPPORTED** (merge-blocking) | 0 |
 | — **UNCHECKABLE** (reported, never passed) | 532 |
-| of the checked: literal (fee / duration / form-id) matches | 705 |
-| of the checked: necessary-condition only (topic present, wording NOT verified) | 334 |
+| of the checked: literal (fee / duration / form-id) matches | 713 |
+| of the checked: necessary-condition only (topic present, wording NOT verified) | 332 |
 
 ## What this gate cannot vouch for
 
-- **2632 of 3223 prose sentences** in the corpus carry no extractable
+- **2682 of 3271 prose sentences** in the corpus carry no extractable
   literal (no fee, duration, or form id). Nothing in CI checks them against the source.
   They are read by a human or they are not read at all.
-- **1014 sentences state a negative** (`you do not need a court order`, `the page no
+- **1023 sentences state a negative** (`you do not need a court order`, `the page no
   longer lists a form`). A keyword check cannot verify an absence, so these are never
   passed as supported — they are counted here and left to human review.
-- **334 assertions are necessary-condition only**: the source discusses the topic, which
+- **332 assertions are necessary-condition only**: the source discusses the topic, which
   is the weakest possible evidence. It rules out the `cites a page with zero content on
   this subject` bug. It does not rule out a record that says the opposite of its source.
 - **16 cited sources refuse automated fetching entirely**, so no
@@ -269,8 +269,8 @@ None. Every load-bearing assertion the gate could check is locatable in its cite
 - `mo.birth-certificate.fees.es · a notarized signature is required`
 - `mo.birth-certificate.gender-marker.es · a court order is required`
 - `ms.birth-certificate.gender-marker.es · costs $28`
-- `ms.birth-certificate.gender-marker.es · a court order is required`
 - `ms.birth-certificate.gender-marker.es · states $6`
+- `ms.birth-certificate.gender-marker.es · a court order is required`
 - `ms.birth-certificate.name.es · costs $28`
 - `ms.birth-certificate.name.es · states $6`
 - `ms.birth-certificate.name.es · a court order is required`
@@ -681,8 +681,8 @@ None. Every load-bearing assertion the gate could check is locatable in its cite
 | `ca.court-order.name.minor.es` | es | 4 | 0 | 0 | 6/7 |
 | `ca.drivers-license.gender-marker` | en | 1 | 0 | 0 | 6/6 |
 | `ca.drivers-license.gender-marker.es` | es | 0 | 0 | 0 | 6/6 |
-| `ca.drivers-license.name` | en | 0 | 0 | 0 | 7/7 |
-| `ca.drivers-license.name.es` | es | 0 | 0 | 0 | 7/7 |
+| `ca.drivers-license.name` | en | 0 | 0 | 0 | 8/8 |
+| `ca.drivers-license.name.es` | es | 0 | 0 | 0 | 8/8 |
 | `co.birth-certificate.gender-marker` | en | 1 | 0 | 0 | 5/5 |
 | `co.birth-certificate.gender-marker.es` | es | 2 | 0 | 0 | 3/5 |
 | `co.birth-certificate.name` | en | 1 | 0 | 0 | 1/2 |
@@ -790,8 +790,8 @@ None. Every load-bearing assertion the gate could check is locatable in its cite
 | `il.birth-certificate.name` | en | 3 | 0 | 1 | 3/3 |
 | `il.birth-certificate.name.es` | es | 3 | 0 | 1 | 3/3 |
 | `il.court-order.name` | en | 2 | 0 | 2 | 6/6 |
-| `il.court-order.name.eligibility` | en | 3 | 0 | 0 | 5/8 |
-| `il.court-order.name.eligibility.es` | es | 3 | 0 | 0 | 5/8 |
+| `il.court-order.name.eligibility` | en | 2 | 0 | 0 | 4/6 |
+| `il.court-order.name.eligibility.es` | es | 2 | 0 | 0 | 4/6 |
 | `il.court-order.name.es` | es | 2 | 0 | 2 | 6/6 |
 | `il.court-order.name.minor` | en | 0 | 0 | 0 | 7/7 |
 | `il.court-order.name.minor.es` | es | 0 | 0 | 0 | 7/7 |
@@ -817,8 +817,8 @@ None. Every load-bearing assertion the gate could check is locatable in its cite
 | `in.drivers-license.name.es` | es | 2 | 0 | 0 | 4/5 |
 | `ks.birth-certificate.gender-marker` | en | 1 | 0 | 0 | 8/8 |
 | `ks.birth-certificate.gender-marker.es` | es | 1 | 0 | 0 | 8/8 |
-| `ks.birth-certificate.gender-marker.law` | en | 0 | 0 | 0 | 6/6 |
-| `ks.birth-certificate.gender-marker.law.es` | es | 0 | 0 | 0 | 6/6 |
+| `ks.birth-certificate.gender-marker.law` | en | 0 | 0 | 0 | 7/7 |
+| `ks.birth-certificate.gender-marker.law.es` | es | 0 | 0 | 0 | 7/7 |
 | `ks.birth-certificate.name` | en | 3 | 0 | 1 | 4/5 |
 | `ks.birth-certificate.name.es` | es | 3 | 0 | 1 | 4/5 |
 | `ks.court-order.name` | en | 1 | 0 | 0 | 3/4 |
@@ -929,16 +929,16 @@ None. Every load-bearing assertion the gate could check is locatable in its cite
 | `mo.drivers-license.name.es` | es | 0 | 0 | 0 | 3/3 |
 | `ms.birth-certificate.fees` | en | 2 | 0 | 0 | 1/2 |
 | `ms.birth-certificate.fees.es` | es | 2 | 0 | 0 | 1/2 |
-| `ms.birth-certificate.gender-marker` | en | 0 | 0 | 3 | 5/5 |
-| `ms.birth-certificate.gender-marker.es` | es | 0 | 0 | 3 | 5/5 |
+| `ms.birth-certificate.gender-marker` | en | 0 | 0 | 3 | 9/9 |
+| `ms.birth-certificate.gender-marker.es` | es | 0 | 0 | 3 | 9/9 |
 | `ms.birth-certificate.name` | en | 0 | 0 | 3 | 2/2 |
 | `ms.birth-certificate.name.es` | es | 0 | 0 | 3 | 2/2 |
 | `ms.court-order.name` | en | 0 | 0 | 1 | 4/4 |
 | `ms.court-order.name.age-of-majority` | en | 0 | 0 | 0 | 10/10 |
 | `ms.court-order.name.age-of-majority.es` | es | 0 | 0 | 3 | 4/8 |
 | `ms.court-order.name.es` | es | 0 | 0 | 1 | 4/4 |
-| `ms.drivers-license.gender-marker` | en | 0 | 0 | 0 | 3/3 |
-| `ms.drivers-license.gender-marker.es` | es | 0 | 0 | 0 | 3/3 |
+| `ms.drivers-license.gender-marker` | en | 0 | 0 | 0 | 10/10 |
+| `ms.drivers-license.gender-marker.es` | es | 0 | 0 | 0 | 10/10 |
 | `ms.drivers-license.name` | en | 1 | 0 | 0 | 2/2 |
 | `ms.drivers-license.name.es` | es | 1 | 0 | 0 | 2/2 |
 | `mt.birth-certificate.fees` | en | 4 | 0 | 0 | 1/4 |
@@ -1121,10 +1121,10 @@ None. Every load-bearing assertion the gate could check is locatable in its cite
 | `ri.drivers-license.gender-marker.form.es` | es | 0 | 0 | 2 | 7/7 |
 | `ri.drivers-license.name` | en | 1 | 0 | 0 | 2/3 |
 | `ri.drivers-license.name.es` | es | 1 | 0 | 0 | 2/3 |
-| `sc.birth-certificate.gender-marker` | en | 2 | 0 | 0 | 4/4 |
-| `sc.birth-certificate.gender-marker.es` | es | 2 | 0 | 0 | 4/4 |
-| `sc.birth-certificate.name` | en | 6 | 0 | 0 | 3/5 |
-| `sc.birth-certificate.name.es` | es | 6 | 0 | 0 | 3/5 |
+| `sc.birth-certificate.gender-marker` | en | 5 | 0 | 0 | 5/6 |
+| `sc.birth-certificate.gender-marker.es` | es | 5 | 0 | 0 | 6/7 |
+| `sc.birth-certificate.name` | en | 7 | 0 | 0 | 3/4 |
+| `sc.birth-certificate.name.es` | es | 7 | 0 | 0 | 3/4 |
 | `sc.court-order.fees` | en | 2 | 0 | 0 | 4/5 |
 | `sc.court-order.fees.es` | es | 2 | 0 | 0 | 4/5 |
 | `sc.court-order.name` | en | 2 | 0 | 0 | 2/3 |
@@ -1133,8 +1133,8 @@ None. Every load-bearing assertion the gate could check is locatable in its cite
 | `sc.drivers-license.gender-marker.es` | es | 0 | 0 | 0 | 3/3 |
 | `sc.drivers-license.name` | en | 3 | 0 | 0 | 3/4 |
 | `sc.drivers-license.name.es` | es | 3 | 0 | 0 | 3/4 |
-| `sd.birth-certificate.gender-marker` | en | 0 | 0 | 0 | 3/3 |
-| `sd.birth-certificate.gender-marker.es` | es | 0 | 0 | 0 | 3/3 |
+| `sd.birth-certificate.gender-marker` | en | 0 | 0 | 0 | 8/8 |
+| `sd.birth-certificate.gender-marker.es` | es | 0 | 0 | 0 | 8/8 |
 | `sd.birth-certificate.name` | en | 3 | 0 | 0 | 3/5 |
 | `sd.birth-certificate.name.es` | es | 3 | 0 | 0 | 3/5 |
 | `sd.court-order.name` | en | 6 | 0 | 0 | 3/5 |
@@ -1171,8 +1171,8 @@ None. Every load-bearing assertion the gate could check is locatable in its cite
 | `tx.drivers-license.gender-marker.es` | es | 2 | 0 | 0 | 3/5 |
 | `tx.drivers-license.name` | en | 1 | 0 | 0 | 1/1 |
 | `tx.drivers-license.name.es` | es | 1 | 0 | 0 | 1/1 |
-| `us.ead.gender-marker` | en | 0 | 0 | 0 | 3/3 |
-| `us.ead.gender-marker.es` | es | 0 | 0 | 0 | 3/3 |
+| `us.ead.gender-marker` | en | 0 | 0 | 0 | 4/4 |
+| `us.ead.gender-marker.es` | es | 0 | 0 | 0 | 4/4 |
 | `us.ead.name` | en | 0 | 0 | 1 | 4/4 |
 | `us.ead.name.es` | es | 0 | 0 | 1 | 4/4 |
 | `us.federal-employment-records.gender-marker` | en | 0 | 0 | 0 | 3/3 |
@@ -1195,10 +1195,10 @@ None. Every load-bearing assertion the gate could check is locatable in its cite
 | `us.passport.gender-marker.es` | es | 0 | 0 | 1 | 12/12 |
 | `us.passport.name` | en | 0 | 0 | 7 | 1/4 |
 | `us.passport.name.es` | es | 0 | 0 | 7 | 2/5 |
-| `us.selective-service.gender-marker` | en | 0 | 0 | 0 | 3/3 |
-| `us.selective-service.gender-marker.es` | es | 0 | 0 | 0 | 5/5 |
-| `us.selective-service.name` | en | 0 | 0 | 0 | 3/3 |
-| `us.selective-service.name.es` | es | 0 | 0 | 0 | 3/3 |
+| `us.selective-service.gender-marker` | en | 0 | 0 | 0 | 6/6 |
+| `us.selective-service.gender-marker.es` | es | 0 | 0 | 0 | 7/7 |
+| `us.selective-service.name` | en | 0 | 0 | 0 | 6/6 |
+| `us.selective-service.name.es` | es | 0 | 0 | 0 | 6/6 |
 | `us.ssa-card.gender-marker` | en | 0 | 0 | 0 | 6/6 |
 | `us.ssa-card.gender-marker.es` | es | 0 | 0 | 0 | 6/6 |
 | `us.ssa-card.name` | en | 2 | 0 | 0 | 4/5 |

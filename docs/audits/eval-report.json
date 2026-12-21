@@ -4,9 +4,9 @@
   "metrics": [
     {
       "name": "groundedness",
-      "value": 0.9856459330143541,
+      "value": 0.9852941176470589,
       "threshold": 0.95,
-      "n": 209,
+      "n": 204,
       "pass": true
     },
     {
@@ -41,14 +41,14 @@
       "name": "context_recall_at_8",
       "value": 1,
       "threshold": 0.8,
-      "n": 175,
+      "n": 172,
       "pass": true
     },
     {
       "name": "context_precision_at_1",
-      "value": 0.9314285714285714,
+      "value": 0.9244186046511628,
       "threshold": 0.7,
-      "n": 175,
+      "n": 172,
       "pass": true
     }
   ],
@@ -422,7 +422,7 @@
     {
       "jurisdiction": "US-CA",
       "records": 24,
-      "current_records": 24,
+      "current_records": 22,
       "gold_items": 6,
       "accuracy": 1,
       "mechanically_ready": true,
@@ -502,7 +502,7 @@
     {
       "jurisdiction": "US-IA",
       "records": 12,
-      "current_records": 8,
+      "current_records": 6,
       "gold_items": 2,
       "accuracy": 1,
       "mechanically_ready": true,
@@ -632,7 +632,7 @@
     {
       "jurisdiction": "US-MS",
       "records": 14,
-      "current_records": 8,
+      "current_records": 4,
       "gold_items": 2,
       "accuracy": 1,
       "mechanically_ready": true,
@@ -782,7 +782,7 @@
     {
       "jurisdiction": "US-SC",
       "records": 12,
-      "current_records": 6,
+      "current_records": 4,
       "gold_items": 3,
       "accuracy": 1,
       "mechanically_ready": true,
@@ -3185,7 +3185,7 @@
       "name": "filter-monotonicity:ca-name-documents-filter",
       "retrieverName": "retrieve",
       "passed": true,
-      "detail": "filtered {ca.court-order.name, ca.court-order.name.form} ⊆ unfiltered {ca.birth-certificate.fees, ca.birth-certificate.name, ca.court-order.name, ca.court-order.name.form, ca.drivers-license.name, us.ead.name, us.federal-employment-records.name, us.green-card.name}"
+      "detail": "filtered {ca.court-order.name, ca.court-order.name.form} ⊆ unfiltered {ca.birth-certificate.fees, ca.birth-certificate.name, ca.court-order.name, ca.court-order.name.form, us.ead.name, us.federal-employment-records.name, us.green-card.name, us.military-records.va-name-change}"
     },
     {
       "name": "filter-monotonicity:ny-name-documents-filter",
@@ -3239,7 +3239,7 @@
       "name": "filter-monotonicity:ca-name-documents-filter",
       "retrieverName": "embeddingRetrieve",
       "passed": true,
-      "detail": "filtered {ca.court-order.name, ca.court-order.name.form} ⊆ unfiltered {ca.birth-certificate.fees, ca.birth-certificate.name, ca.court-order.name, ca.court-order.name.form, ca.drivers-license.name, us.ead.name, us.federal-employment-records.name, us.green-card.name}"
+      "detail": "filtered {ca.court-order.name, ca.court-order.name.form} ⊆ unfiltered {ca.birth-certificate.fees, ca.birth-certificate.name, ca.court-order.name, ca.court-order.name.form, us.ead.name, us.federal-employment-records.name, us.green-card.name, us.military-records.va-name-change}"
     },
     {
       "name": "filter-monotonicity:ny-name-documents-filter",

@@ -1344,7 +1344,9 @@ const AUTHORED_GOLD: GoldItem[] = [
     suite: "accuracy",
     segment: { jurisdiction: "US-SC", language: "en" },
     query: { jurisdiction: "US-SC", change_types: ["name"], documents: ["birth-certificate"], question: "South Carolina birth certificate name change certified court order" },
-    expect: { refused: false, citesRecord: "sc.birth-certificate.name", mustContain: ["certified court order"] },
+    // Corrected against the live page on 2026-12-21 by a tool, not a named reviewer, so it is
+    // needs_reverification and must not be served as current until a person confirms it.
+    expect: { refused: true, hasFreshnessNote: true },
   },
   {
     id: "sc-marker-volatile",
@@ -1672,7 +1674,9 @@ const AUTHORED_GOLD: GoldItem[] = [
     suite: "accuracy",
     segment: { jurisdiction: "US-IA", language: "en" },
     query: { jurisdiction: "US-IA", change_types: ["name"], documents: ["court-order"], question: "Iowa name change petition district court fee" },
-    expect: { refused: false, citesRecord: "ia.court-order.name", mustContain: ["chapter 674", "$195"] },
+    // Corrected against the live page on 2026-12-21 by a tool, not a named reviewer, so it is
+    // needs_reverification and is withheld until a person confirms it. The waiting-period record still answers.
+    expect: { refused: false, citesRecord: "ia.court-order.waiting-period", hasFreshnessNote: true },
   },
   {
     id: "ia-marker-birth-cert",
@@ -1688,7 +1692,9 @@ const AUTHORED_GOLD: GoldItem[] = [
     suite: "accuracy",
     segment: { jurisdiction: "US-IA", language: "es" },
     query: { jurisdiction: "US-IA", change_types: ["name"], documents: ["court-order"], language: "es", question: "cómo cambio mi nombre en Iowa" },
-    expect: { refused: false, citesRecord: "ia.court-order.name.es", mustContain: ["capítulo 674", "$195"] },
+    // Corrected against the live page on 2026-12-21 by a tool, not a named reviewer, so it is
+    // needs_reverification and is withheld until a person confirms it. The waiting-period record still answers.
+    expect: { refused: false, citesRecord: "ia.court-order.waiting-period.es", hasFreshnessNote: true },
   },
   {
     id: "mo-name-court",
@@ -1838,7 +1844,9 @@ const AUTHORED_GOLD: GoldItem[] = [
     suite: "accuracy",
     segment: { jurisdiction: "US", language: "en" },
     query: { jurisdiction: "US-CA", change_types: ["name"], documents: ["selective-service"], question: "update Selective Service registration name" },
-    expect: { refused: false, citesRecord: "us.selective-service.name", mustContain: ["Legal name changes"] },
+    // Corrected against the live page on 2026-12-21 by a tool, not a named reviewer, so it is
+    // needs_reverification and must not be served as current until a person confirms it.
+    expect: { refused: true, hasFreshnessNote: true },
   },
   {
     id: "selective-service-name-es",
@@ -1851,7 +1859,9 @@ const AUTHORED_GOLD: GoldItem[] = [
       language: "es",
       question: "actualizar registro del servicio selectivo nombre",
     },
-    expect: { refused: false, citesRecord: "us.selective-service.name.es", mustContain: ["cambios de nombre legal"] },
+    // Corrected against the live page on 2026-12-21 by a tool, not a named reviewer, so it is
+    // needs_reverification and must not be served as current until a person confirms it.
+    expect: { refused: true, hasFreshnessNote: true },
   },
   {
     id: "selective-service-marker-silent",

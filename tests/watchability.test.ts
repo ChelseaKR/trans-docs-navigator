@@ -108,6 +108,8 @@ test("the live corpus + forms report exactly the sources the launch-gate row nam
     // on the Legislature's own bill-document site, so no baseline can be taken —
     // deliberate, with the Mississippi corpus.
     "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2100-2199/SB2126SG.pdf",
+    // Mississippi's 2026 driver's-license act (SB 2322): same site, same reason (PDF only).
+    "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2300-2399/SB2322SG.pdf",
     // Delaware: the Court of Common Pleas name-change petition packet, the DMV's gender-
     // designation procedure and its Form MV2020, and the Division of Public Health's
     // Gender Reassignment instructions and Requester's Affidavit are all PDFs whose text
@@ -167,7 +169,7 @@ test("the live corpus + forms report exactly the sources the launch-gate row nam
     // Mississippi's Vital Records rules (birth-certificate name and sex-designation
     // amendment) are only published as a PDF, so no baseline can be taken —
     // deliberate, with the Mississippi corpus.
-    "https://msdh.ms.gov/phs/VR_rules_2023_new_format.pdf",
+    "https://msdh.ms.gov/resources/media/21420.pdf",
     // North Dakota's Century Code chapter 23-02.1 (the statute restricting
     // gender-identity-based sex-designation amendments, 23-02.1-25.1) is only
     // published as a PDF of the whole chapter, so no baseline can be taken —
@@ -209,14 +211,12 @@ test("the live corpus + forms report exactly the sources the launch-gate row nam
     "https://travel.state.gov/content/travel/en/passports/have-passport/change-correct.html",
     "https://travel.state.gov/en/passports/apply/unique-needs/sex-markers.html",
     "https://travel.state.gov/es/pasaportes/renovar-o-reemplazar/cambiar-o-corregir.html",
+    // South Dakota Supreme Court opinion 2026 S.D. 12, published only as a PDF.
+    "https://ujs.sd.gov/media/iz0bwub5/30970.pdf",
     // North Carolina's Birth Certificate Modification Application (Form DHHS 1578) is
     // a PDF whose text this pipeline cannot extract, so no baseline can be taken —
     // deliberate addition with the North Carolina corpus.
     "https://vitalrecords.nc.gov/documents/NCOVR-BirthModificationsApplicationFinal-07072022v6.pdf",
-    // Utah's Form UDOH-OVRS-902 (Amendment of a Record by Court Order) — registered in
-    // forms/registry.json (form_ref for ut.birth-certificate.name) but never fetched via
-    // `make source-baseline`, so it has no drift baseline — deliberate, with the Utah corpus.
-    "https://vitalrecords.utah.gov/wp-content/uploads/902-Affidavit-to-Amend-by-Court-Order.pdf",
     "https://www.azdhs.gov/documents/vital-records/manuals/correction-affidavit-correct-amend-birth.pdf?v=20260409",
     // Tennessee's enacted "definition of sex" bill (SB 1440 / HB 239, 2023) is only
     // published as a PDF on the General Assembly's own site, so no baseline can be

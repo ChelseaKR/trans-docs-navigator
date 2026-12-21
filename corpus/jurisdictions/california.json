@@ -104,8 +104,8 @@
       "name"
     ],
     "topic": "California driver's license name change",
-    "statement": "To change the name on your California driver's license or ID, first change your name with the Social Security Administration. Then use the DMV's online application to apply for a new DL/ID card with your new name. Your name change is not complete until you come into a DMV field office.",
-    "detail": "The DMV checks your information with Social Security first. If the two do not match, your application is denied. Bring proof of your true full name from the DMV's acceptable documents list. If you have legally changed your name before, the DMV may also ask for a name change document that shows your legal name both before and after the change.",
+    "statement": "To change the name on your California driver's license or ID, first change your name with the Social Security Administration. Then use the DMV's online application to apply for a new DL/ID card with your new name. The DMV says you can finish the change without an office visit if you do not want a new photo.",
+    "detail": "The DMV checks your information with Social Security first. If the two do not match, your application is denied. If you want a new photo, visit a DMV field office. Bring your current card and proof of your true full name from the DMV's acceptable documents list. If you have legally changed your name before, the DMV may also ask for a name change document that shows your legal name both before and after the change.",
     "cost": {
       "amount_usd": null,
       "note": "The page does not state an amount. It says to be ready to pay the appropriate licensing fee."
@@ -116,11 +116,11 @@
     "source": {
       "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/updating-information-on-your-driver-license-or-identification-dl-id-card/",
       "title": "California DMV — Update Information on Your Driver's License or ID Card",
-      "last_verified": "2026-07-13",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
-    "verification_status": "verified",
-    "recheck_sla_days": 90,
+    "verification_status": "needs_reverification",
+    "recheck_sla_days": 30,
     "language": "en"
   },
   {

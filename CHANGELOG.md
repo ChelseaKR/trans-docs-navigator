@@ -7,6 +7,16 @@ lives under `[Unreleased]`.
 
 ## [Unreleased]
 
+### Fixed
+- **Fourteen records and seven form links corrected against official sources (2026-12-21).**
+  Among them: Mississippi's 2026 driver's-license law (SB 2322), South Carolina's court-order route
+  for a birth-certificate sex change, the South Dakota Supreme Court's 2026 ruling, Iowa's $215
+  filing fee (was $195), and California's DMV name change without an office visit. English and
+  Spanish changed together. A tool made the corrections, so each record is `needs_reverification`
+  and is withheld until a named person confirms it. Only the baselines of re-read sources moved.
+  `tests/source-corrections-2026-12.test.ts` pins the corrections; the full list, and the sources
+  nobody could check, are in `docs/audits/source-review-2026-12.md`.
+
 ### Changed
 - **Lapsed records are explained in plain language, and /compare no longer prints their
   claims.** Every jurisdiction record passed its recheck date on 2026-10-12. The checklist,

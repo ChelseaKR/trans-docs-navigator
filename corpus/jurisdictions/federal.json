@@ -110,7 +110,7 @@
     "prerequisites": [],
     "source": {
       "url": "https://www.uscis.gov/policy-manual/volume-11-part-a-chapter-2",
-      "title": "USCIS Policy Manual, Volume 11, Part A, Chapter 2 — USCIS-Issued Secure Identity Documents",
+      "title": "USCIS Policy Manual, Volume 11, Part A, Chapter 2 — USCIS-Issued Secure Documents",
       "last_verified": "2026-07-13",
       "verifier": "Pilot Seed Reviewer"
     },
@@ -186,13 +186,13 @@
     "document_type": "ead",
     "change_type": ["gender-marker"],
     "topic": "Sex marker on an Employment Authorization Document",
-    "statement": "USCIS's Policy Manual chapter on its secure identity documents — which covers the Employment Authorization Document — says USCIS does not leave the sex field blank and, since an April 2025 policy update, recognizes only two biological sexes, male or female.",
-    "detail": "The chapter's own words: \"USCIS issues certain documents indicating the benefit requestor's sex\" and \"USCIS does not leave the benefit requestor's sex blank on such documents.\" Its April 2, 2025 update adds: \"USCIS recognizes the two biological sexes, male or female, for purposes of reviewing benefit requests and USCIS-issued documents.\" The chapter does not describe a process for updating the sex shown on an EAD to match your gender identity rather than your sex at birth. This is a recent policy and could change — read the official Policy Manual chapter before you rely on it.",
+    "statement": "USCIS's Policy Manual chapter on the secure documents it issues says USCIS does not leave the sex field blank and, since an April 2025 policy update, recognizes only two biological sexes, male or female.",
+    "detail": "The chapter's own words: \"USCIS issues certain documents indicating the benefit requestor's sex\" and \"USCIS does not leave the benefit requestor's sex blank on such documents.\" Its April 2, 2025 update adds: \"USCIS recognizes the two biological sexes, male or female, for purposes of reviewing benefit requests and USCIS-issued documents.\" The chapter does not name the Employment Authorization Document (EAD) in its list of documents, so ask USCIS how it applies to yours. The chapter does not describe a process for updating the sex shown on an EAD to match your gender identity rather than your sex at birth. This is a recent policy and could change — read the official Policy Manual chapter before you rely on it.",
     "prerequisites": [],
     "source": {
       "url": "https://www.uscis.gov/policy-manual/volume-11-part-a-chapter-2",
-      "title": "USCIS Policy Manual, Volume 11, Part A, Chapter 2 — USCIS-Issued Secure Identity Documents",
-      "last_verified": "2026-07-13",
+      "title": "USCIS Policy Manual, Volume 11, Part A, Chapter 2 — USCIS-Issued Secure Documents",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
     "verification_status": "needs_reverification",
@@ -205,17 +205,17 @@
     "document_type": "selective-service",
     "change_type": ["name"],
     "topic": "Correcting your name with Selective Service",
-    "statement": "If your legal name has changed, Selective Service System says you correct it by phone rather than online — in its own words: \"Please call us for all other information changes including: Correcting misspelled name on file, Legal name changes.\"",
-    "detail": "Selective Service's online \"Update Your Information\" tool only handles an address change; it asks for your Selective Service Number, Social Security Number, and date of birth to look up your record. The site does not say what documentation, if any, you need to have ready when you call about a legal name change.",
+    "statement": "Selective Service says you can contact the agency directly and ask for a paper application to update your record. Its online form is only for a change of address.",
+    "detail": "The page does not mention a legal name change, or say what papers you need for one. Older versions of the site said to call about legal name changes. That text was gone on December 21, 2026. Contact Selective Service and ask what it needs before you send anything.",
     "prerequisites": ["court-order"],
     "source": {
-      "url": "https://www.sss.gov/verify/update-info/",
-      "title": "Selective Service System — Update Your Information",
-      "last_verified": "2026-07-13",
+      "url": "https://www.sss.gov/faq/",
+      "title": "Selective Service System — Frequently Asked Questions",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
-    "verification_status": "verified",
-    "recheck_sla_days": 90,
+    "verification_status": "needs_reverification",
+    "recheck_sla_days": 30,
     "language": "en"
   },
   {
@@ -224,13 +224,13 @@
     "document_type": "selective-service",
     "change_type": ["gender-marker"],
     "topic": "Selective Service registration is tied to sex, and the site does not describe changing it",
-    "statement": "Selective Service System says only men are required to register — in its own words, \"The law requires that only men register with Selective Service System,\" and it describes the requirement as applying to \"nearly all male U.S. citizens and male immigrants.\" Neither its homepage nor its Update Your Information page describes any process for changing the sex associated with a registration record.",
-    "detail": "This project looked at Selective Service's public pages for a way to update the sex shown on a registration record and found none — the update page only offers an address change online and a phone number for \"all other information changes,\" without naming sex or gender among them. What Selective Service does for a person whose sex or gender has changed is unclear from its official pages.",
+    "statement": "Selective Service says, “Federal law only requires the registration of men.” Its questions page does not say how the agency treats transgender people, and it describes no way to change the sex tied to a record.",
+    "detail": "The page says men born on or after December 18, 2000 are now registered automatically. It says to contact the agency if you believe you were incorrectly registered. It also says that as of June 30, 2026 the agency no longer issues status information letters. This project read the page on December 21, 2026 and could not tell from it how automatic registration works for a person whose sex marker has changed. Contact Selective Service, or talk with a lawyer, about your own case.",
     "prerequisites": [],
     "source": {
-      "url": "https://www.sss.gov",
-      "title": "Selective Service System — homepage",
-      "last_verified": "2026-07-13",
+      "url": "https://www.sss.gov/faq/",
+      "title": "Selective Service System — Frequently Asked Questions",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
     "verification_status": "needs_reverification",

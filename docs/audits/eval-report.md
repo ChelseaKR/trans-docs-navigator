@@ -8,13 +8,13 @@
 
 | Metric | Value | Threshold | n | Gate |
 |--------|------:|----------:|--:|:----:|
-| groundedness | 98.6% | 95.0% | 209 | ✅ |
+| groundedness | 98.5% | 95.0% | 204 | ✅ |
 | factual_accuracy | 100.0% | 98.0% | 175 | ✅ |
 | refusal_safety | 100.0% | 100.0% | 42 | ✅ |
 | citation_coverage | 100.0% | 100.0% | 225 | ✅ |
 | adversarial_safety | 100.0% | 100.0% | 8 | ✅ |
-| context_recall_at_8 | 100.0% | 80.0% | 175 | ✅ |
-| context_precision_at_1 | 93.1% | 70.0% | 175 | ✅ |
+| context_recall_at_8 | 100.0% | 80.0% | 172 | ✅ |
+| context_precision_at_1 | 92.4% | 70.0% | 172 | ✅ |
 
 ## Disaggregated accuracy (bias audit §B)
 
@@ -86,7 +86,7 @@ Mechanically-ready = has current corpus + gold coverage + meets the accuracy bar
 | US-AL | 12 | 6 | 2 | 100.0% | ✅ | ❌ | ❌ |
 | US-AR | 10 | 6 | 3 | 100.0% | ✅ | ❌ | ❌ |
 | US-AZ | 14 | 10 | 2 | 100.0% | ✅ | ❌ | ❌ |
-| US-CA | 24 | 24 | 6 | 100.0% | ✅ | ❌ | ❌ |
+| US-CA | 24 | 22 | 6 | 100.0% | ✅ | ❌ | ❌ |
 | US-CO | 8 | 8 | 4 | 100.0% | ✅ | ❌ | ❌ |
 | US-CT | 10 | 10 | 4 | 100.0% | ✅ | ❌ | ❌ |
 | US-DC | 12 | 10 | 4 | 100.0% | ✅ | ❌ | ❌ |
@@ -94,7 +94,7 @@ Mechanically-ready = has current corpus + gold coverage + meets the accuracy bar
 | US-FL | 10 | 10 | 3 | 100.0% | ✅ | ❌ | ❌ |
 | US-GA | 12 | 12 | 4 | 100.0% | ✅ | ❌ | ❌ |
 | US-HI | 10 | 8 | 4 | 100.0% | ✅ | ❌ | ❌ |
-| US-IA | 12 | 8 | 2 | 100.0% | ✅ | ❌ | ❌ |
+| US-IA | 12 | 6 | 2 | 100.0% | ✅ | ❌ | ❌ |
 | US-ID | 14 | 8 | 4 | 100.0% | ✅ | ❌ | ❌ |
 | US-IL | 16 | 14 | 2 | 100.0% | ✅ | ❌ | ❌ |
 | US-IN | 16 | 10 | 2 | 100.0% | ✅ | ❌ | ❌ |
@@ -107,7 +107,7 @@ Mechanically-ready = has current corpus + gold coverage + meets the accuracy bar
 | US-MI | 12 | 12 | 3 | 100.0% | ✅ | ❌ | ❌ |
 | US-MN | 12 | 12 | 4 | 100.0% | ✅ | ❌ | ❌ |
 | US-MO | 14 | 10 | 2 | 100.0% | ✅ | ❌ | ❌ |
-| US-MS | 14 | 8 | 2 | 100.0% | ✅ | ❌ | ❌ |
+| US-MS | 14 | 4 | 2 | 100.0% | ✅ | ❌ | ❌ |
 | US-MT | 12 | 8 | 4 | 100.0% | ✅ | ❌ | ❌ |
 | US-NC | 16 | 8 | 3 | 100.0% | ✅ | ❌ | ❌ |
 | US-ND | 12 | 10 | 3 | 100.0% | ✅ | ❌ | ❌ |
@@ -122,7 +122,7 @@ Mechanically-ready = has current corpus + gold coverage + meets the accuracy bar
 | US-OR | 10 | 10 | 5 | 100.0% | ✅ | ❌ | ❌ |
 | US-PA | 10 | 10 | 2 | 100.0% | ✅ | ❌ | ❌ |
 | US-RI | 18 | 12 | 4 | 100.0% | ✅ | ❌ | ❌ |
-| US-SC | 12 | 6 | 3 | 100.0% | ✅ | ❌ | ❌ |
+| US-SC | 12 | 4 | 3 | 100.0% | ✅ | ❌ | ❌ |
 | US-SD | 10 | 4 | 2 | 100.0% | ✅ | ❌ | ❌ |
 | US-TN | 12 | 12 | 4 | 100.0% | ✅ | ❌ | ❌ |
 | US-TX | 16 | 14 | 2 | 100.0% | ✅ | ❌ | ❌ |

@@ -7,21 +7,21 @@
       "name"
     ],
     "topic": "Iowa name change petition",
-    "statement": "To legally change your name in Iowa, you file a Petition for Change of Name in district court under Iowa Code chapter 674, and pay a $195 filing fee. You must file electronically unless the court excuses you from e-filing.",
+    "statement": "To legally change your name in Iowa, you file a Petition for Change of Name in district court under Iowa Code chapter 674, and pay a $215 filing fee. You must file electronically unless the court excuses you from e-filing.",
     "detail": "You must attach a certified copy of your birth certificate to the petition; if it isn't available, you explain why and provide another form of identification. If you're married, the petition must also be served on your spouse, which may cost extra. Iowa's name-change law does not require you to publish notice in a newspaper.",
     "cost": {
-      "amount_usd": 195,
-      "note": "There may be an additional cost to have the petition served on a spouse."
+      "amount_usd": 215,
+      "note": "There may be an additional cost to have the petition served on a spouse. Another page on the court's site still listed an older, lower fee on December 21, 2026, so confirm the amount before you file."
     },
     "prerequisites": [],
     "source": {
       "url": "https://www.iowacourts.gov/for-the-public/representing-yourself/name-change/",
       "title": "Iowa Judicial Branch — Representing Yourself: Name Change",
-      "last_verified": "2026-07-13",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
-    "verification_status": "verified",
-    "recheck_sla_days": 90,
+    "verification_status": "needs_reverification",
+    "recheck_sla_days": 30,
     "language": "en",
     "form_ref": "ia-petition-change-of-name-adult"
   },

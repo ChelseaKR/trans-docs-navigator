@@ -21,6 +21,8 @@ repos:
     rev: cef0300fd0fc4d2a87a85fa2093c6b283ea36f4b  # v5.0.0
     hooks:
       - id: end-of-file-fixer
+        # Snapshots are hashed byte for byte (`make fidelity`); a final newline breaks the hash.
+        exclude: ^corpus/snapshots/
       - id: trailing-whitespace
       - id: check-yaml
       - id: check-added-large-files

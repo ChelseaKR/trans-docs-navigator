@@ -58,13 +58,13 @@
       "gender-marker"
     ],
     "topic": "Mississippi driver's license/ID sex or gender designation",
-    "statement": "Mississippi's Driver Service Bureau publishes its full list of required documents for a name change, proof of residency, and proof of date of birth. That list does not mention sex or gender anywhere, and the Bureau names no form or process for changing the sex or gender shown on a license or ID card.",
-    "detail": "Read the Bureau's current pages yourself, or call a local Driver Service Bureau office, before assuming a route is open or closed.",
+    "statement": "A Mississippi law in effect since July 1, 2026 (Senate Bill 2322) says a new, renewed, or duplicate driver's license must show the sex “determined at birth,” and that this cannot be changed except in three narrow cases.",
+    "detail": "The three cases are: a clerical error; a sex that was misidentified at birth because of a verifiable disorder of sex development; and a license that was changed earlier to show a sex other than the one recorded at birth. The law says that third kind of license may be corrected. It does not say here whether the state will do that when you renew. The section names driver's licenses, temporary driving permits, and commercial licenses. It does not name ID cards. This project could not open the Driver Service Bureau's own pages on December 21, 2026. If your license was already changed, talk with a lawyer before you renew or replace it.",
     "prerequisites": [],
     "source": {
-      "url": "https://www.driverservicebureau.dps.ms.gov/node/303",
-      "title": "Mississippi Department of Public Safety, Driver Service Bureau — Required Documents",
-      "last_verified": "2026-07-13",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2300-2399/SB2322SG.pdf",
+      "title": "Mississippi Legislature — Senate Bill 2322 (2026 Regular Session), as sent to the Governor",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
     "verification_status": "needs_reverification",
@@ -79,7 +79,7 @@
       "name"
     ],
     "topic": "Mississippi birth certificate name change",
-    "statement": "Mississippi lets you add a court-ordered name change to a birth certificate as a marginal note: you send a certified copy of the court order that changed your name, plus the required fee, and the state notes the change without erasing your birth name.",
+    "statement": "Mississippi lets you add a court-ordered name change to a birth certificate as a marginal note: you send a certified Mississippi chancery court order that changed your name, plus the required fee, and the state notes the change without erasing your birth name.",
     "detail": "Mississippi's own rule warns that a chancery court name-change judgment does not by itself entitle you to a birth-certificate amendment unless the State Board of Health was made a party to the case — ask about joining the Board of Health when you file your name-change petition if you also want your birth certificate updated.",
     "cost": {
       "amount_usd": 28,
@@ -89,13 +89,13 @@
       "court-order"
     ],
     "source": {
-      "url": "https://msdh.ms.gov/phs/VR_rules_2023_new_format.pdf",
-      "title": "Mississippi State Department of Health — Rules Governing the Registration and Certification of Vital Events (Rev. May 11, 2023)",
-      "last_verified": "2026-07-13",
+      "url": "https://msdh.ms.gov/resources/media/21420.pdf",
+      "title": "Mississippi State Department of Health — Rules Governing the Registration and Certification of Vital Events (Rev. October 10, 2025)",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
-    "verification_status": "verified",
-    "recheck_sla_days": 90,
+    "verification_status": "needs_reverification",
+    "recheck_sla_days": 30,
     "language": "en"
   },
   {
@@ -106,17 +106,17 @@
       "gender-marker"
     ],
     "topic": "Mississippi birth certificate sex designation",
-    "statement": "Mississippi's vital-records rules let you add a sex-designation change to a birth certificate as a marginal note: you send a certified court order, a medical statement attesting to the reassignment, and the required fee.",
-    "detail": "This is not a rewrite of the original record — the note is added alongside the original entry. Mississippi's Department of Health has not published this option on its consumer-facing birth-certificate or Q&A web pages; it appears only in this rule. Confirm current practice directly with the Department before relying on it.",
+    "statement": "Mississippi's vital-records rules say a sex reassignment is added to a birth certificate as a marginal note when the state receives a certified Mississippi chancery court order and the required fee.",
+    "detail": "The rule names a Mississippi chancery court order, and does not mention an order from another state. An earlier version of the rule also asked for a medical statement; the October 2025 version does not list one. The rule does not say when a court will grant the order. This is not a rewrite of the original record — the note is added alongside the original entry. Mississippi's Department of Health has not published this option on its consumer-facing birth-certificate or Q&A web pages; it appears only in this rule. Confirm current practice directly with the Department before relying on it.",
     "cost": {
       "amount_usd": 28,
       "note": "This fee is for a court-order or affidavit amendment and includes one certified copy of the amended record. Additional certified copies ordered at the same time cost $6.00 each."
     },
     "prerequisites": [],
     "source": {
-      "url": "https://msdh.ms.gov/phs/VR_rules_2023_new_format.pdf",
-      "title": "Mississippi State Department of Health — Rules Governing the Registration and Certification of Vital Events (Rev. May 11, 2023)",
-      "last_verified": "2026-07-13",
+      "url": "https://msdh.ms.gov/resources/media/21420.pdf",
+      "title": "Mississippi State Department of Health — Rules Governing the Registration and Certification of Vital Events (Rev. October 10, 2025)",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
     "verification_status": "needs_reverification",
@@ -140,13 +140,13 @@
     },
     "prerequisites": [],
     "source": {
-      "url": "https://msdh.ms.gov/msdhsite/_static/31,0,109,808.html",
+      "url": "https://msdh.ms.gov/programs-services/public-health-services/vital-records/birth-certificates",
       "title": "Mississippi State Department of Health — Birth Certificates",
-      "last_verified": "2026-07-13",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
-    "verification_status": "verified",
-    "recheck_sla_days": 90,
+    "verification_status": "needs_reverification",
+    "recheck_sla_days": 30,
     "language": "en"
   },
   {

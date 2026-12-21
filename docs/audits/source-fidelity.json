@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/source-fidelity.ts",
   "records": 688,
-  "supported": 1039,
+  "supported": 1045,
   "unsupported": 0,
   "uncheckable": 532,
   "unfetchable_sources": [
@@ -22,8 +22,8 @@
     "https://odh.ohio.gov/know-our-programs/vital-statistics/changing-correcting-birth-record → unreachable (fetch and curl both failed): the host's edge/WAF returns a 404 error page to this project's declared user-agent on every odh.ohio.gov path (confirmed on the root domain too), while a browser user-agent gets 200; we do not spoof a browser UA. Records citing it can only be verified by a human reading the page.",
     "https://travel.state.gov/es/pasaportes/renovar-o-reemplazar/cambiar-o-corregir.html → HTTP 403: the host refuses this project's declared user-agent; we do not spoof a browser UA. Records citing it can only be verified by a human reading the page."
   ],
-  "unchecked_prose_sentences": 2632,
-  "total_prose_sentences": 3223,
+  "unchecked_prose_sentences": 2682,
+  "total_prose_sentences": 3271,
   "audits": [
     {
       "recordId": "al.court-order.name",
@@ -1037,9 +1037,9 @@
       "language": "en",
       "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/updating-information-on-your-driver-license-or-identification-dl-id-card/",
       "results": [],
-      "uncheckedProse": 7,
+      "uncheckedProse": 8,
       "negatedClaims": 2,
-      "totalSentences": 7
+      "totalSentences": 8
     },
     {
       "recordId": "ca.drivers-license.gender-marker",
@@ -2204,27 +2204,27 @@
       "language": "en",
       "url": "https://www.uscis.gov/policy-manual/volume-11-part-a-chapter-2",
       "results": [],
-      "uncheckedProse": 3,
-      "negatedClaims": 2,
-      "totalSentences": 3
+      "uncheckedProse": 4,
+      "negatedClaims": 3,
+      "totalSentences": 4
     },
     {
       "recordId": "us.selective-service.name",
       "language": "en",
-      "url": "https://www.sss.gov/verify/update-info/",
+      "url": "https://www.sss.gov/faq/",
       "results": [],
-      "uncheckedProse": 3,
+      "uncheckedProse": 6,
       "negatedClaims": 1,
-      "totalSentences": 3
+      "totalSentences": 6
     },
     {
       "recordId": "us.selective-service.gender-marker",
       "language": "en",
-      "url": "https://www.sss.gov",
+      "url": "https://www.sss.gov/faq/",
       "results": [],
-      "uncheckedProse": 3,
-      "negatedClaims": 2,
-      "totalSentences": 3
+      "uncheckedProse": 6,
+      "negatedClaims": 3,
+      "totalSentences": 6
     },
     {
       "recordId": "us.military-records.correction",
@@ -3080,20 +3080,11 @@
           "strength": "literal",
           "verdict": "supported",
           "why": "the source names ILCS5"
-        },
-        {
-          "kind": "duration",
-          "key": "6 month",
-          "label": "states \"6 month\"",
-          "field": "detail",
-          "strength": "literal",
-          "verdict": "supported",
-          "why": "the source states \"6 month\""
         }
       ],
-      "uncheckedProse": 5,
+      "uncheckedProse": 4,
       "negatedClaims": 3,
-      "totalSentences": 8
+      "totalSentences": 6
     },
     {
       "recordId": "il.drivers-license.gender-marker",
@@ -3536,12 +3527,12 @@
       "results": [
         {
           "kind": "money",
-          "key": "195",
-          "label": "costs $195",
+          "key": "215",
+          "label": "costs $215",
           "field": "cost.amount_usd",
           "strength": "literal",
           "verdict": "supported",
-          "why": "the source states $195"
+          "why": "the source states $215"
         },
         {
           "kind": "form-id",
@@ -3665,9 +3656,9 @@
       "language": "en",
       "url": "https://ksrevisor.gov/statutes/chapters/ch77/077_002_0007.html",
       "results": [],
-      "uncheckedProse": 6,
+      "uncheckedProse": 7,
       "negatedClaims": 0,
-      "totalSentences": 6
+      "totalSentences": 7
     },
     {
       "recordId": "ks.birth-certificate.name",
@@ -5317,16 +5308,16 @@
     {
       "recordId": "ms.drivers-license.gender-marker",
       "language": "en",
-      "url": "https://www.driverservicebureau.dps.ms.gov/node/303",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2300-2399/SB2322SG.pdf",
       "results": [],
-      "uncheckedProse": 3,
-      "negatedClaims": 1,
-      "totalSentences": 3
+      "uncheckedProse": 10,
+      "negatedClaims": 4,
+      "totalSentences": 10
     },
     {
       "recordId": "ms.birth-certificate.name",
       "language": "en",
-      "url": "https://msdh.ms.gov/phs/VR_rules_2023_new_format.pdf",
+      "url": "https://msdh.ms.gov/resources/media/21420.pdf",
       "results": [
         {
           "kind": "money",
@@ -5363,7 +5354,7 @@
     {
       "recordId": "ms.birth-certificate.gender-marker",
       "language": "en",
-      "url": "https://msdh.ms.gov/phs/VR_rules_2023_new_format.pdf",
+      "url": "https://msdh.ms.gov/resources/media/21420.pdf",
       "results": [
         {
           "kind": "money",
@@ -5393,14 +5384,14 @@
           "why": "the source is application/pdf — this gate extracts text from HTML only, so nothing in it can be checked"
         }
       ],
-      "uncheckedProse": 5,
-      "negatedClaims": 2,
-      "totalSentences": 5
+      "uncheckedProse": 9,
+      "negatedClaims": 5,
+      "totalSentences": 9
     },
     {
       "recordId": "ms.birth-certificate.fees",
       "language": "en",
-      "url": "https://msdh.ms.gov/msdhsite/_static/31,0,109,808.html",
+      "url": "https://msdh.ms.gov/programs-services/public-health-services/vital-records/birth-certificates",
       "results": [
         {
           "kind": "money",
@@ -8553,15 +8544,6 @@
           "why": "the source discusses this topic (necessary condition only — NOT verified)"
         },
         {
-          "kind": "money",
-          "key": "3",
-          "label": "states $3",
-          "field": "detail",
-          "strength": "literal",
-          "verdict": "supported",
-          "why": "the source states $3"
-        },
-        {
           "kind": "duration",
           "key": "1 business-day",
           "label": "states \"1 business-day\"",
@@ -8587,17 +8569,53 @@
           "strength": "literal",
           "verdict": "supported",
           "why": "the source states \"2 week\""
+        },
+        {
+          "kind": "money",
+          "key": "12",
+          "label": "states $12",
+          "field": "cost.note",
+          "strength": "literal",
+          "verdict": "supported",
+          "why": "the source states $12"
+        },
+        {
+          "kind": "money",
+          "key": "3",
+          "label": "states $3",
+          "field": "cost.note",
+          "strength": "literal",
+          "verdict": "supported",
+          "why": "the source states $3"
         }
       ],
       "uncheckedProse": 3,
       "negatedClaims": 0,
-      "totalSentences": 5
+      "totalSentences": 4
     },
     {
       "recordId": "sc.birth-certificate.gender-marker",
       "language": "en",
       "url": "https://dph.sc.gov/public/vital-records/birth-certificates",
       "results": [
+        {
+          "kind": "money",
+          "key": "15",
+          "label": "costs $15",
+          "field": "cost.amount_usd",
+          "strength": "literal",
+          "verdict": "supported",
+          "why": "the source states $15"
+        },
+        {
+          "kind": "duration",
+          "key": "2 week",
+          "label": "states \"2 week\"",
+          "field": "detail",
+          "strength": "literal",
+          "verdict": "supported",
+          "why": "the source states \"2 week\""
+        },
         {
           "kind": "requirement",
           "key": "court-order-required",
@@ -8608,27 +8626,36 @@
           "why": "the source discusses this topic (necessary condition only — NOT verified)"
         },
         {
-          "kind": "requirement",
-          "key": "notarized",
-          "label": "a notarized signature is required",
-          "field": "detail",
-          "strength": "necessary-condition",
+          "kind": "money",
+          "key": "12",
+          "label": "states $12",
+          "field": "cost.note",
+          "strength": "literal",
           "verdict": "supported",
-          "why": "the source discusses this topic (necessary condition only — NOT verified)"
+          "why": "the source states $12"
+        },
+        {
+          "kind": "money",
+          "key": "3",
+          "label": "states $3",
+          "field": "cost.note",
+          "strength": "literal",
+          "verdict": "supported",
+          "why": "the source states $3"
         }
       ],
-      "uncheckedProse": 4,
+      "uncheckedProse": 5,
       "negatedClaims": 1,
-      "totalSentences": 4
+      "totalSentences": 6
     },
     {
       "recordId": "sd.birth-certificate.gender-marker",
       "language": "en",
-      "url": "https://doh.sd.gov/licensing-and-records/vital-records/amendments-court-orders/",
+      "url": "https://ujs.sd.gov/media/iz0bwub5/30970.pdf",
       "results": [],
-      "uncheckedProse": 3,
-      "negatedClaims": 3,
-      "totalSentences": 3
+      "uncheckedProse": 8,
+      "negatedClaims": 1,
+      "totalSentences": 8
     },
     {
       "recordId": "sd.birth-certificate.name",
@@ -9983,9 +10010,9 @@
       "language": "es",
       "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/updating-information-on-your-driver-license-or-identification-dl-id-card/",
       "results": [],
-      "uncheckedProse": 7,
+      "uncheckedProse": 8,
       "negatedClaims": 2,
-      "totalSentences": 7
+      "totalSentences": 8
     },
     {
       "recordId": "co.birth-certificate.gender-marker.es",
@@ -11279,12 +11306,12 @@
       "results": [
         {
           "kind": "money",
-          "key": "195",
-          "label": "costs $195",
+          "key": "215",
+          "label": "costs $215",
           "field": "cost.amount_usd",
           "strength": "literal",
           "verdict": "supported",
-          "why": "the source states $195"
+          "why": "the source states $215"
         },
         {
           "kind": "form-id",
@@ -11738,20 +11765,11 @@
           "strength": "literal",
           "verdict": "supported",
           "why": "the source names ILCS5"
-        },
-        {
-          "kind": "duration",
-          "key": "6 month",
-          "label": "states \"6 month\"",
-          "field": "detail",
-          "strength": "literal",
-          "verdict": "supported",
-          "why": "the source states \"6 month\""
         }
       ],
-      "uncheckedProse": 5,
+      "uncheckedProse": 4,
       "negatedClaims": 3,
-      "totalSentences": 8
+      "totalSentences": 6
     },
     {
       "recordId": "il.court-order.name.minor.es",
@@ -12055,9 +12073,9 @@
       "language": "es",
       "url": "https://ksrevisor.gov/statutes/chapters/ch77/077_002_0007.html",
       "results": [],
-      "uncheckedProse": 6,
+      "uncheckedProse": 7,
       "negatedClaims": 1,
-      "totalSentences": 6
+      "totalSentences": 7
     },
     {
       "recordId": "ks.birth-certificate.name.es",
@@ -13835,7 +13853,7 @@
     {
       "recordId": "ms.birth-certificate.fees.es",
       "language": "es",
-      "url": "https://msdh.ms.gov/msdhsite/_static/31,0,109,808.html",
+      "url": "https://msdh.ms.gov/programs-services/public-health-services/vital-records/birth-certificates",
       "results": [
         {
           "kind": "money",
@@ -13863,7 +13881,7 @@
     {
       "recordId": "ms.birth-certificate.gender-marker.es",
       "language": "es",
-      "url": "https://msdh.ms.gov/phs/VR_rules_2023_new_format.pdf",
+      "url": "https://msdh.ms.gov/resources/media/21420.pdf",
       "results": [
         {
           "kind": "money",
@@ -13875,15 +13893,6 @@
           "why": "the source is application/pdf — this gate extracts text from HTML only, so nothing in it can be checked"
         },
         {
-          "kind": "requirement",
-          "key": "court-order-required",
-          "label": "a court order is required",
-          "field": "statement",
-          "strength": "necessary-condition",
-          "verdict": "uncheckable",
-          "why": "the source is application/pdf — this gate extracts text from HTML only, so nothing in it can be checked"
-        },
-        {
           "kind": "money",
           "key": "6",
           "label": "states $6",
@@ -13891,16 +13900,25 @@
           "strength": "literal",
           "verdict": "uncheckable",
           "why": "the source is application/pdf — this gate extracts text from HTML only, so nothing in it can be checked"
+        },
+        {
+          "kind": "requirement",
+          "key": "court-order-required",
+          "label": "a court order is required",
+          "field": "cost.note",
+          "strength": "necessary-condition",
+          "verdict": "uncheckable",
+          "why": "the source is application/pdf — this gate extracts text from HTML only, so nothing in it can be checked"
         }
       ],
-      "uncheckedProse": 5,
-      "negatedClaims": 2,
-      "totalSentences": 5
+      "uncheckedProse": 9,
+      "negatedClaims": 5,
+      "totalSentences": 9
     },
     {
       "recordId": "ms.birth-certificate.name.es",
       "language": "es",
-      "url": "https://msdh.ms.gov/phs/VR_rules_2023_new_format.pdf",
+      "url": "https://msdh.ms.gov/resources/media/21420.pdf",
       "results": [
         {
           "kind": "money",
@@ -13956,11 +13974,11 @@
     {
       "recordId": "ms.drivers-license.gender-marker.es",
       "language": "es",
-      "url": "https://www.driverservicebureau.dps.ms.gov/node/303",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2300-2399/SB2322SG.pdf",
       "results": [],
-      "uncheckedProse": 3,
-      "negatedClaims": 2,
-      "totalSentences": 3
+      "uncheckedProse": 10,
+      "negatedClaims": 4,
+      "totalSentences": 10
     },
     {
       "recordId": "ms.drivers-license.name.es",
@@ -16820,6 +16838,24 @@
       "url": "https://dph.sc.gov/public/vital-records/birth-certificates",
       "results": [
         {
+          "kind": "money",
+          "key": "15",
+          "label": "costs $15",
+          "field": "cost.amount_usd",
+          "strength": "literal",
+          "verdict": "supported",
+          "why": "the source states $15"
+        },
+        {
+          "kind": "duration",
+          "key": "2 week",
+          "label": "states \"2 week\"",
+          "field": "detail",
+          "strength": "literal",
+          "verdict": "supported",
+          "why": "the source states \"2 week\""
+        },
+        {
           "kind": "requirement",
           "key": "court-order-required",
           "label": "a court order is required",
@@ -16829,18 +16865,27 @@
           "why": "the source discusses this topic (necessary condition only — NOT verified)"
         },
         {
-          "kind": "requirement",
-          "key": "notarized",
-          "label": "a notarized signature is required",
-          "field": "detail",
-          "strength": "necessary-condition",
+          "kind": "money",
+          "key": "12",
+          "label": "states $12",
+          "field": "cost.note",
+          "strength": "literal",
           "verdict": "supported",
-          "why": "the source discusses this topic (necessary condition only — NOT verified)"
+          "why": "the source states $12"
+        },
+        {
+          "kind": "money",
+          "key": "3",
+          "label": "states $3",
+          "field": "cost.note",
+          "strength": "literal",
+          "verdict": "supported",
+          "why": "the source states $3"
         }
       ],
-      "uncheckedProse": 4,
-      "negatedClaims": 2,
-      "totalSentences": 4
+      "uncheckedProse": 6,
+      "negatedClaims": 1,
+      "totalSentences": 7
     },
     {
       "recordId": "sc.birth-certificate.name.es",
@@ -16864,15 +16909,6 @@
           "strength": "necessary-condition",
           "verdict": "supported",
           "why": "the source discusses this topic (necessary condition only — NOT verified)"
-        },
-        {
-          "kind": "money",
-          "key": "3",
-          "label": "states $3",
-          "field": "detail",
-          "strength": "literal",
-          "verdict": "supported",
-          "why": "the source states $3"
         },
         {
           "kind": "duration",
@@ -16900,11 +16936,29 @@
           "strength": "literal",
           "verdict": "supported",
           "why": "the source states \"2 week\""
+        },
+        {
+          "kind": "money",
+          "key": "12",
+          "label": "states $12",
+          "field": "cost.note",
+          "strength": "literal",
+          "verdict": "supported",
+          "why": "the source states $12"
+        },
+        {
+          "kind": "money",
+          "key": "3",
+          "label": "states $3",
+          "field": "cost.note",
+          "strength": "literal",
+          "verdict": "supported",
+          "why": "the source states $3"
         }
       ],
       "uncheckedProse": 3,
-      "negatedClaims": 1,
-      "totalSentences": 5
+      "negatedClaims": 0,
+      "totalSentences": 4
     },
     {
       "recordId": "sc.court-order.fees.es",
@@ -17011,11 +17065,11 @@
     {
       "recordId": "sd.birth-certificate.gender-marker.es",
       "language": "es",
-      "url": "https://doh.sd.gov/licensing-and-records/vital-records/amendments-court-orders/",
+      "url": "https://ujs.sd.gov/media/iz0bwub5/30970.pdf",
       "results": [],
-      "uncheckedProse": 3,
-      "negatedClaims": 3,
-      "totalSentences": 3
+      "uncheckedProse": 8,
+      "negatedClaims": 1,
+      "totalSentences": 8
     },
     {
       "recordId": "sd.birth-certificate.name.es",
@@ -17584,9 +17638,9 @@
       "language": "es",
       "url": "https://www.uscis.gov/policy-manual/volume-11-part-a-chapter-2",
       "results": [],
-      "uncheckedProse": 3,
-      "negatedClaims": 2,
-      "totalSentences": 3
+      "uncheckedProse": 4,
+      "negatedClaims": 3,
+      "totalSentences": 4
     },
     {
       "recordId": "us.ead.name.es",
@@ -17823,20 +17877,20 @@
     {
       "recordId": "us.selective-service.gender-marker.es",
       "language": "es",
-      "url": "https://www.sss.gov",
+      "url": "https://www.sss.gov/faq/",
       "results": [],
-      "uncheckedProse": 5,
+      "uncheckedProse": 7,
       "negatedClaims": 3,
-      "totalSentences": 5
+      "totalSentences": 7
     },
     {
       "recordId": "us.selective-service.name.es",
       "language": "es",
-      "url": "https://www.sss.gov/verify/update-info/",
+      "url": "https://www.sss.gov/faq/",
       "results": [],
-      "uncheckedProse": 3,
-      "negatedClaims": 1,
-      "totalSentences": 3
+      "uncheckedProse": 6,
+      "negatedClaims": 2,
+      "totalSentences": 6
     },
     {
       "recordId": "us.ssa-card.gender-marker.es",

@@ -251,9 +251,9 @@
     ],
     "title": "Form VS 23 — Application to Amend a Birth Record After a Court Order Name Change",
     "source": {
-      "url": "https://www.cdph.ca.gov/CDPH%20Document%20Library/ControlledForms/VS23.pdf",
+      "url": "https://www.cdph.ca.gov/documents/controlledforms/vs23.pdf",
       "title": "California Department of Public Health Form VS 23",
-      "last_verified": "2026-07-13",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     }
   },
@@ -266,9 +266,9 @@
     ],
     "title": "Form VS 24B — Application to Amend a Birth Record",
     "source": {
-      "url": "https://www.cdph.ca.gov/CDPH%20Document%20Library/ControlledForms/VS24B.pdf",
+      "url": "https://www.cdph.ca.gov/documents/controlledforms/vs24b.pdf",
       "title": "California Department of Public Health Form VS 24B",
-      "last_verified": "2026-07-13",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     }
   },
@@ -281,9 +281,9 @@
     ],
     "title": "Form JDF 205 — Motion to Waive Fees",
     "source": {
-      "url": "https://www.coloradojudicial.gov/sites/default/files/2024-05/JDF205.pdf",
+      "url": "https://www.coloradojudicial.gov/sites/default/files/2026-11/JDF205.pdf",
       "title": "Colorado Judicial Branch Form JDF 205 — Motion to Waive Fees",
-      "last_verified": "2026-09-05",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     }
   },
@@ -553,9 +553,9 @@
     ],
     "title": "Petition for Change of Name of Adult (no dissolution of marriage)",
     "source": {
-      "url": "https://www.iowacourts.gov/browse/files/642d2f50936e41a095396f8fd7f2277c/download",
+      "url": "https://www.iowacourts.gov/browse/files/caa96c21721944ebb1c1c730c99ac1dd/download",
       "title": "Iowa Judicial Branch — Petition for Change of Name",
-      "last_verified": "2026-09-05",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     }
   },
@@ -568,9 +568,9 @@
     ],
     "title": "Petition for Change of Name of Minor Child",
     "source": {
-      "url": "https://www.iowacourts.gov/browse/files/7e131a3beca64fb4bce6f3cb50687cc1/download",
+      "url": "https://www.iowacourts.gov/browse/files/a669b54202ff43909552000a0f335baf/download",
       "title": "Iowa Judicial Branch — Petition for Change of Name of Minor Child",
-      "last_verified": "2026-09-05",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     }
   },
@@ -1373,9 +1373,9 @@
     ],
     "title": "Affidavit to Amend Mississippi Certificate of Live Birth (Form 1126)",
     "source": {
-      "url": "https://msdh.ms.gov/page/resources/7983.pdf",
+      "url": "https://msdh.ms.gov/resources/media/7983.pdf",
       "title": "Mississippi State Department of Health, Office of Vital Records — Affidavit to Amend Mississippi Certificate of Live Birth (Form 1126)",
-      "last_verified": "2026-09-05",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     }
   },
@@ -2296,11 +2296,11 @@
       "name",
       "gender-marker"
     ],
-    "title": "Form UDOH-OVRS-902 — Amendment of a Record by Court Order",
+    "title": "Form DHHS-OVRS-902 — Amendment of a Record by Court Order",
     "source": {
-      "url": "https://vitalrecords.utah.gov/wp-content/uploads/902-Affidavit-to-Amend-by-Court-Order.pdf",
-      "title": "Utah Office of Vital Records and Statistics, Form UDOH-OVRS-902 — Amendment of a Record by Court Order",
-      "last_verified": "2026-09-05",
+      "url": "https://vitalrecords.utah.gov/wp-content/uploads/902-Affidavit-to-Amend-by-Court-Order-062426.pdf",
+      "title": "Utah Office of Vital Records and Statistics, Form DHHS-OVRS-902 — Amendment of a Record by Court Order",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     }
   },

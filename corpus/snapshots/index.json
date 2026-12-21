@@ -229,8 +229,8 @@
     },
     "https://dph.sc.gov/public/vital-records/birth-certificates": {
       "file": "dph-sc-gov-public-vital-records-birth-certificates-20fa4e2d.txt",
-      "fetched": "2026-09-05",
-      "sha256": "cef34c1385f9ba13ecee4529fc9e48818a9b24b2f2963e2322647243cd697ae4"
+      "fetched": "2026-12-21",
+      "sha256": "10f9aeddcce77a7f6b8faf05296626381a9cbb074062b9ea69003efc26575b64"
     },
     "https://dphhs.mt.gov/assets/Statistics/VitalStats/MTGenderDesignationForm.pdf": {
       "file": null,
@@ -394,8 +394,8 @@
     },
     "https://ksrevisor.gov/statutes/chapters/ch77/077_002_0007.html": {
       "file": "ksrevisor-gov-statutes-chapters-ch77-077-002-0007-html-f88087ee.txt",
-      "fetched": "2026-09-05",
-      "sha256": "c3e60e9e46413134e10f9dab559f2c276a0c560b7819416c35805caa89493828"
+      "fetched": "2026-12-21",
+      "sha256": "4c311114ca35a40293fa3737446e558a5ef0f3b4d83631bfe7517e56c08b537a"
     },
     "https://law.lis.virginia.gov/vacode/title32.1/chapter7/section32.1-269/": {
       "file": "law-lis-virginia-gov-vacode-title32-1-chapter7-section32-1-269-73b3e9a8.txt",
@@ -439,18 +439,6 @@
       "file": "michiganlegalhelp-org-resources-ids-and-name-change-i-want-change-my-n-6b5aa298.txt",
       "fetched": "2026-09-05",
       "sha256": "fc217fcb3910797ba2efe9761ee9a348b998ebb22b2398939fe14b03fd8b3785"
-    },
-    "https://msdh.ms.gov/msdhsite/_static/31,0,109,808.html": {
-      "file": "msdh-ms-gov-msdhsite-static-31-0-109-808-html-9d4cc439.txt",
-      "fetched": "2026-09-05",
-      "sha256": "aac3383830de492a192369b1f3f4ba6881ee163bf9079f0042bf38394f394a38"
-    },
-    "https://msdh.ms.gov/phs/VR_rules_2023_new_format.pdf": {
-      "file": null,
-      "fetched": "2026-09-06",
-      "unextractable": {
-        "reason": "the source is application/pdf — this gate extracts text from HTML only, so nothing in it can be checked"
-      }
     },
     "https://mva.maryland.gov/about-mva/Pages/changing-gender.aspx": {
       "file": "mva-maryland-gov-about-mva-pages-changing-gender-aspx-9297167f.txt",
@@ -879,8 +867,8 @@
     },
     "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/updating-information-on-your-driver-license-or-identification-dl-id-card/": {
       "file": "dmv-ca-gov-portal-driver-licenses-identification-cards-updating-inform-7207a6ab.txt",
-      "fetched": "2026-07-13",
-      "sha256": "53bb9423399b6292c22a8d0748877ea2200ff25cf77faafea41988da38710c9e"
+      "fetched": "2026-12-21",
+      "sha256": "e87eb994a4f94fdc2ba419a888a01c1d56956f8dd04dfd0a655397c0cb609140"
     },
     "https://www.dmv.nh.gov/drivers-licensenon-driver-ids/update-personal-information": {
       "file": null,
@@ -1048,8 +1036,8 @@
     },
     "https://www.iowacourts.gov/for-the-public/representing-yourself/name-change/": {
       "file": "iowacourts-gov-for-the-public-representing-yourself-name-change-751ac722.txt",
-      "fetched": "2026-09-05",
-      "sha256": "ae764e97ada300bd8c6616482bf4d05d9e20af0296f1eddd541e1694f3ba7003"
+      "fetched": "2026-12-21",
+      "sha256": "da458e1b12ceb47be783c96edb38a7eed952df2a5bfacddbd5beeac3d3b7b1e9"
     },
     "https://www.kdhe.ks.gov/FAQ.aspx?QID=265": {
       "file": "kdhe-ks-gov-faq-aspx-e05d17a5.txt",
@@ -1396,16 +1384,6 @@
         "reason": "the source is application/pdf — this gate extracts text from HTML only, so nothing in it can be checked"
       }
     },
-    "https://www.sss.gov": {
-      "file": "sss-gov-e5b83ce5.txt",
-      "fetched": "2026-09-06",
-      "sha256": "6b7255f0832764cfaee4f02e922032e88256908a3b17c8bd24ff35335b4cd206"
-    },
-    "https://www.sss.gov/verify/update-info/": {
-      "file": "sss-gov-verify-update-info-84b96d65.txt",
-      "fetched": "2026-09-06",
-      "sha256": "159482554d29198b45f39e5e032cb5b56888cb367766c94b36fc75c98347cda5"
-    },
     "https://www.tn.gov/content/dam/tn/health/documents/vital-records/PH-1186-Application-to-Amend-A-Tennessee-Birth-Record.pdf": {
       "file": null,
       "fetched": "2026-09-06",
@@ -1435,8 +1413,8 @@
     },
     "https://www.uscis.gov/policy-manual/volume-11-part-a-chapter-2": {
       "file": "uscis-gov-policy-manual-volume-11-part-a-chapter-2-ebafc863.txt",
-      "fetched": "2026-09-06",
-      "sha256": "2595fd0ea3354afe62e4a36b243fb34245ec3e1f028b9e90e0d86ebe6f44d944"
+      "fetched": "2026-12-21",
+      "sha256": "bf6a8affd5e6659da49dbf607e56a7768d327b05fd3e717609e6eaed6463cb6c"
     },
     "https://www.uscis.gov/policy-manual/volume-12-part-k-chapter-4": {
       "file": "uscis-gov-policy-manual-volume-12-part-k-chapter-4-3a8c4937.txt",
@@ -1581,8 +1559,8 @@
     },
     "https://ilga.gov/Documents/legislation/ilcs/documents/073500050K21-101.htm": {
       "file": "ilga-gov-documents-legislation-ilcs-documents-073500050k21-101-htm-defc29fc.txt",
-      "fetched": "2026-09-05",
-      "sha256": "8a4569f37cdad84bd3e210662f17b943b5cdb91cd1c31ac0b6d9bb7e1770e9d7"
+      "fetched": "2026-12-21",
+      "sha256": "38976d7ef129faee799b0dc4eadffe42e77c89dadc1c380b216d5f1f41452d53"
     },
     "https://www.in.gov/health/vital-records/": {
       "file": "in-gov-health-vital-records-89ba5214.txt",
@@ -1627,6 +1605,37 @@
       "file": "dmv-dc-gov-book-dmv-fees-driver-license-fees-31a781cc.txt",
       "fetched": "2026-09-05",
       "sha256": "988db3de90da9ea08ab9ad08660a8391511eafeb4153b4354a02aeb27cb078f6"
+    },
+    "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2300-2399/SB2322SG.pdf": {
+      "file": null,
+      "fetched": "2026-12-21",
+      "unextractable": {
+        "reason": "the source is application/pdf — this gate extracts text from HTML only, so nothing in it can be checked"
+      }
+    },
+    "https://msdh.ms.gov/programs-services/public-health-services/vital-records/birth-certificates": {
+      "file": "msdh-ms-gov-programs-services-public-health-services-vital-records-bir-ad9fa0c6.txt",
+      "fetched": "2026-12-21",
+      "sha256": "cd1eabcc7309991dc192f8e48868beae82a458c201294b717e18ca63bf23a137"
+    },
+    "https://msdh.ms.gov/resources/media/21420.pdf": {
+      "file": null,
+      "fetched": "2026-12-21",
+      "unextractable": {
+        "reason": "the source is application/pdf — this gate extracts text from HTML only, so nothing in it can be checked"
+      }
+    },
+    "https://ujs.sd.gov/media/iz0bwub5/30970.pdf": {
+      "file": null,
+      "fetched": "2026-12-21",
+      "unextractable": {
+        "reason": "the source is application/pdf — this gate extracts text from HTML only, so nothing in it can be checked"
+      }
+    },
+    "https://www.sss.gov/faq/": {
+      "file": "sss-gov-faq-1e0896cf.txt",
+      "fetched": "2026-12-21",
+      "sha256": "67c6e372aa11213ce191dab26b671434048e673c36e564353cd4fc6675d4f949"
     }
   }
 }

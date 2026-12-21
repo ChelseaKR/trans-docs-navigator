@@ -7,13 +7,13 @@
       "gender-marker"
     ],
     "topic": "South Dakota birth certificate sex designation",
-    "statement": "South Dakota's official page on birth-certificate amendments describes changes to a name, a date of birth, and other recorded facts, but it does not describe any way to change the sex shown on a birth certificate.",
-    "detail": "This project could not find a South Dakota government page describing a sex-designation change process for a birth certificate. This has been a contested legal question: do not assume a route is open based on what is possible in another state, and confirm directly with South Dakota Vital Records or an attorney before relying on any specific process.",
+    "statement": "In 2026 the South Dakota Supreme Court ruled that the state's birth-certificate rule only lets a sex designation be corrected if it was recorded wrongly at the time of birth. The court upheld the denial of a transgender woman's request (2026 S.D. 12).",
+    "detail": "The case is In the Matter of the Petition of Sigrid Kristiane Nielsen. The court read Administrative Rule 44:09:05:02 and also rejected the claim that the rule violates equal protection. This record relays a court opinion. The Department of Health's page on amendments describes no way to change the sex shown on a birth certificate. Talk with a lawyer before you file.",
     "prerequisites": [],
     "source": {
-      "url": "https://doh.sd.gov/licensing-and-records/vital-records/amendments-court-orders/",
-      "title": "South Dakota Department of Health — Amendments & Court Orders",
-      "last_verified": "2026-07-13",
+      "url": "https://ujs.sd.gov/media/iz0bwub5/30970.pdf",
+      "title": "Supreme Court of South Dakota — Petition of Nielsen, 2026 S.D. 12",
+      "last_verified": "2026-12-21",
       "verifier": "Pilot Seed Reviewer"
     },
     "verification_status": "needs_reverification",
